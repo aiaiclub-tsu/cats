@@ -41,23 +41,6 @@
     .ct-note { font-size:12px; color:#9B8A7E; line-height:1.9; margin-top:22px; }
     .ct-note a { color:#2a7a77; text-decoration:underline; }
 
-    /* ===== 返信までの流れ ===== */
-    .ct-flow { background:#fff; padding:64px 24px; border-top:1px solid #E8E0D8; }
-    .ct-flow-list { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
-    .ct-flow-item { text-align:center; padding:0 8px; }
-    .ct-flow-num { width:44px; height:44px; border-radius:50%; background:#79c4c1; color:#fff; font-family:'Noto Serif JP',serif; font-size:17px; font-weight:700; display:flex; align-items:center; justify-content:center; margin:0 auto 12px; }
-    .ct-flow-name { font-size:14px; font-weight:800; color:#3D2B1F; margin-bottom:6px; }
-    .ct-flow-desc { font-size:12px; color:#9B8A7E; line-height:1.8; }
-
-    @media (max-width:768px) {
-      .ct-guide-grid, .ct-flow-list { grid-template-columns:1fr; }
-      .ct-form-card { padding:32px 22px; }
-      .ct-btn { width:100%; padding:16px 20px; }
-    }
-  </style>
-</head>
-<body>
-
 <!-- ナビ -->
 <nav class="nav">
   <div class="nav-inner">
@@ -153,34 +136,6 @@
   </div>
 </section>
 
-<!-- 返信までの流れ -->
-<section class="ct-flow">
-  <div class="ct-inner">
-    <div class="ct-head">
-      <span class="ct-en">After Sending</span>
-      <h2 class="ct-title">送信後の流れ</h2>
-      <div class="ct-divider"></div>
-    </div>
-    <div class="ct-flow-list">
-      <div class="ct-flow-item">
-        <div class="ct-flow-num">1</div>
-        <div class="ct-flow-name">フォームを送信</div>
-        <div class="ct-flow-desc">必要事項を入力して送信してください</div>
-      </div>
-      <div class="ct-flow-item">
-        <div class="ct-flow-num">2</div>
-        <div class="ct-flow-name">担当者から返信</div>
-        <div class="ct-flow-desc">3営業日以内に、ご入力のメールアドレス宛にご連絡します</div>
-      </div>
-      <div class="ct-flow-item">
-        <div class="ct-flow-num">3</div>
-        <div class="ct-flow-name">面談・お見合いへ</div>
-        <div class="ct-flow-desc">里親をご希望の場合は、面談の日程を調整します</div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- フッター -->
 <footer style="background:#3D2B1F;color:rgba(255,255,255,0.7);padding:48px 24px 24px;">
   <div style="max-width:1000px;margin:0 auto;">
@@ -220,8 +175,7 @@
   }
 
   // ★★★ ここにGoogleフォームのURLを貼り付けてください ★★★
-  // 例：'https://forms.gle/xxxxxxxxxxxxxxxx'
-  const GOOGLE_FORM_URL = '';
+  const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLScnBk3Rfp26K_DfIxjwedxlmut_a5rpBRoQpHbkrKQ3fnkitg/viewform?usp=dialog';
 
   document.querySelectorAll('.js-form-link').forEach(function (a) {
     if (GOOGLE_FORM_URL) {
