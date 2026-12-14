@@ -3,127 +3,92 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>プライバシーポリシー｜アイ愛クラブ</title>
+  <title>プライバシーポリシー｜アイ愛クラブ（三重県津市）</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&family=Kiwi+Maru:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <style>
-    .policy-body {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 48px 24px;
-    }
-    .policy-updated {
-      font-size: 13px;
-      color: var(--text-muted);
-      margin-bottom: 32px;
-    }
-    .policy-section {
-      margin-bottom: 40px;
-    }
-    .policy-section h2 {
-      font-size: 17px;
-      font-weight: 800;
-      color: var(--primary-dark);
-      margin-bottom: 12px;
-      padding-left: 12px;
-      border-left: 4px solid var(--primary);
-    }
-    .policy-section p,
-    .policy-section li {
-      font-size: 14px;
-      color: var(--text-muted);
-      line-height: 1.9;
-    }
-    .policy-section ul {
-      padding-left: 20px;
-      margin-top: 8px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-    .policy-intro {
-      background: var(--accent);
-      border-radius: var(--radius-lg);
-      padding: 20px 24px;
-      font-size: 14px;
-      color: var(--text-muted);
-      line-height: 1.8;
-      margin-bottom: 40px;
-      border: 1px solid var(--border);
-    }
+    .pv-hero { background:#FFFBF5; padding:72px 24px 48px; text-align:center; border-bottom:1px solid #E8E0D8; }
+    .pv-en { font-size:11px; font-weight:700; letter-spacing:0.2em; color:#79c4c1; text-transform:uppercase; margin-bottom:12px; display:block; }
+    .pv-hero-title { font-family:'Kiwi Maru',serif; font-size:clamp(26px,4vw,38px); font-weight:500; color:#3D2B1F; letter-spacing:0.03em; }
+    .pv-body { max-width:720px; margin:0 auto; padding:56px 24px 72px; }
+    .pv-updated { font-size:13px; color:#9B8A7E; margin-bottom:28px; }
+    .pv-intro { background:#FFFBF5; border:1px solid #E8D5C0; border-radius:16px; padding:20px 24px; font-size:14px; color:#6B5A4E; line-height:1.9; margin-bottom:44px; }
+    .pv-section { margin-bottom:40px; }
+    .pv-section h2 { font-family:'Kiwi Maru',serif; font-size:17px; font-weight:500; color:#3D2B1F; margin-bottom:12px; padding-left:14px; border-left:4px solid #79c4c1; letter-spacing:0.02em; }
+    .pv-section p, .pv-section li { font-size:14px; color:#6B5A4E; line-height:1.95; }
+    .pv-section ul { padding-left:20px; margin-top:8px; display:flex; flex-direction:column; gap:4px; }
+    .pv-section a { color:#2a7a77; text-decoration:underline; }
+    .pv-btn { display:inline-flex; align-items:center; gap:8px; padding:13px 32px; border-radius:99px; background:#79c4c1; color:#fff !important; font-size:14px; font-weight:700; text-decoration:none !important; transition:all 0.2s; }
+    .pv-btn:hover { background:#5BA8A5; opacity:1; }
   </style>
 </head>
 <body>
 
+<!-- ナビ -->
 <nav class="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-logo">アイ愛クラブ</a>
+    <a href="index-main.html" class="nav-logo">
+      <div class="nav-logo-icon">愛</div>
+      アイ愛<span>クラブ</span>
+    </a>
     <ul class="nav-links">
-      <li><a href="cats.html">猫を探す</a></li>
-      <li><a href="about.html">団体について</a></li>
-      <li><a href="flow.html">お迎えの流れ</a></li>
-      <li><a href="column.html">コラム</a></li>
-      <li><a href="contact.html">お問い合わせ</a></li>
+      <li><a href="cats.html"><span style="font-size:10px;display:block;color:#79c4c1;letter-spacing:0.1em;">Cats</span>猫を探す</a></li>
+      <li><a href="about.html"><span style="font-size:10px;display:block;color:#79c4c1;letter-spacing:0.1em;">About</span>団体について</a></li>
+      <li><a href="flow.html"><span style="font-size:10px;display:block;color:#79c4c1;letter-spacing:0.1em;">Flow</span>お迎えの流れ</a></li>
+      <li><a href="column.html"><span style="font-size:10px;display:block;color:#79c4c1;letter-spacing:0.1em;">Column</span>コラム</a></li>
+      <li><a href="contact.html"><span style="font-size:10px;display:block;color:#79c4c1;letter-spacing:0.1em;">Contact</span>お問い合わせ</a></li>
     </ul>
     <button class="nav-login-btn" onclick="location.href='login.html'">団体ログイン</button>
     <button class="nav-hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
   </div>
   <div class="nav-mobile-menu" id="mobileMenu">
-    <a href="cats.html">猫を探す</a>
+    <a href="cats.html">🐱 猫を探す</a>
     <a href="about.html">団体について</a>
     <a href="flow.html">お迎えの流れ</a>
     <a href="column.html">コラム</a>
     <a href="contact.html">お問い合わせ</a>
+    <a href="login.html">団体ログイン</a>
   </div>
 </nav>
 
-<div class="breadcrumb">
-  <div class="breadcrumb-inner">
-    <a href="index.html">トップ</a><span class="sep">›</span>プライバシーポリシー
-  </div>
+<div class="pv-hero">
+  <span class="pv-en">Privacy Policy</span>
+  <h1 class="pv-hero-title">プライバシーポリシー</h1>
 </div>
 
-<section class="hero hero-sm">
-  <span class="section-label">Privacy Policy</span>
-  <h1>プライバシーポリシー</h1>
-</section>
+<div class="pv-body">
+  <p class="pv-updated">制定日：2026年7月　最終改定：2026年11月　保護猫活動団体 アイ愛クラブ</p>
 
-<div class="policy-body">
-  <p class="policy-updated">制定日：2026年7月　保護猫活動団体 アイ愛クラブ</p>
-
-  <div class="policy-intro">
+  <div class="pv-intro">
     保護猫活動団体 アイ愛クラブ（以下「当団体」）は、当ウェブサイトをご利用の方（以下「ユーザー」）の個人情報の取り扱いについて、以下のとおりプライバシーポリシーを定めます。
   </div>
 
-  <!-- 1 -->
-  <div class="policy-section">
+  <div class="pv-section">
     <h2>1. 収集する個人情報</h2>
-    <p>当ウェブサイトでは、お問い合わせフォームを通じて以下の情報を収集することがあります。</p>
+    <p>当ウェブサイトでは、お問い合わせの受付にGoogleフォームを利用しています。ユーザーがフォームに入力された、以下のような情報を収集することがあります（実際の項目はフォームの内容によります）。</p>
     <ul>
       <li>お名前・ふりがな</li>
       <li>メールアドレス</li>
-      <li>電話番号（任意）</li>
-      <li>居住地（都道府県）・住居タイプ</li>
-      <li>お問い合わせの種別および内容</li>
-      <li>気になっている猫の名前（任意）</li>
+      <li>電話番号</li>
+      <li>住所・お住まいの地域、住居の状況</li>
+      <li>気になっている猫の名前、お問い合わせの内容</li>
     </ul>
+    <p style="margin-top:10px;">当ウェブサイト自体のサーバーには、お問い合わせ内容を保存しません。</p>
   </div>
 
-  <!-- 2 -->
-  <div class="policy-section">
+  <div class="pv-section">
     <h2>2. 個人情報の利用目的</h2>
     <p>収集した個人情報は、以下の目的のみに使用します。</p>
     <ul>
       <li>お問い合わせへの返答・ご連絡</li>
-      <li>里親募集に関するご案内</li>
+      <li>里親募集に関するご案内・面談等の日程調整</li>
       <li>譲渡会・イベントのご案内（ご希望の方のみ）</li>
     </ul>
     <p style="margin-top:10px;">上記以外の目的で個人情報を使用することはありません。</p>
   </div>
 
-  <!-- 3 -->
-  <div class="policy-section">
+  <div class="pv-section">
     <h2>3. 個人情報の第三者提供</h2>
     <p>当団体は、以下の場合を除き、収集した個人情報を第三者に提供・開示・譲渡することはありません。</p>
     <ul>
@@ -132,73 +97,92 @@
     </ul>
   </div>
 
-  <!-- 4 -->
-  <div class="policy-section">
+  <div class="pv-section">
     <h2>4. 個人情報の管理・保管</h2>
-    <p>フォームに入力された個人情報は、Google社が提供するサービス（Firebase / Firestore）を利用して保管します。不正アクセス・漏洩・紛失等を防ぐため、適切なアクセス制御を設けています。</p>
-    <p style="margin-top:10px;">お問い合わせへの対応が完了し、当団体が不要と判断した時点で個人情報を削除します。</p>
+    <p>お問い合わせの内容は、当団体が管理するGoogleアカウント上のGoogleフォーム（および回答の保存先であるスプレッドシート）で受け付け、管理します。閲覧できるのは当団体の担当者に限ります。</p>
+    <p style="margin-top:10px;">お問い合わせへの対応が完了し、当団体が不要と判断した時点で、個人情報を削除します。</p>
   </div>
 
-  <!-- 5 -->
-  <div class="policy-section">
+  <div class="pv-section">
     <h2>5. 利用するサービスについて</h2>
-    <p>当ウェブサイトでは以下の外部サービスを利用しています。各サービスの個人情報の取り扱いについては、各社のプライバシーポリシーをご参照ください。</p>
+    <p>当ウェブサイトでは、以下の外部サービスを利用しています。各サービスにおける情報の取り扱いについては、各社のポリシーをご参照ください。</p>
     <ul>
       <li>
-        <strong>Google Firebase / Firestore</strong>（フォームデータの保存）<br>
+        <strong>Googleフォーム</strong>（お問い合わせの受付）<br>
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="font-size:13px;">Googleプライバシーポリシー</a>
       </li>
       <li style="margin-top:8px;">
-        <strong>EmailJS</strong>（メール送信）<br>
-        <a href="https://www.emailjs.com/legal/privacy-policy/" target="_blank" rel="noopener" style="font-size:13px;">EmailJSプライバシーポリシー</a>
+        <strong>Google Firebase</strong>（猫の情報の表示、団体スタッフのログイン）<br>
+        <span style="font-size:13px;">※ お問い合わせ内容は、Firebaseには保存されません。</span>
+      </li>
+      <li style="margin-top:8px;">
+        <strong>GitHub Pages</strong>（ウェブサイトの公開）
       </li>
     </ul>
   </div>
 
-  <!-- 6 -->
-  <div class="policy-section">
-    <h2>6. 開示・訂正・削除のご請求</h2>
+  <div class="pv-section">
+    <h2>6. ブラウザに保存される情報について</h2>
+    <p>「お気に入り」機能では、お気に入りに登録した猫の情報を、お使いの端末のブラウザ（ローカルストレージ）に保存します。この情報には個人を特定する内容は含まれず、当団体が閲覧することもありません。ブラウザの設定から、いつでも削除できます。</p>
+    <p style="margin-top:10px;">また、猫ごとのお気に入りの登録数は、個人を特定しない形で集計し、サイト上の表示に利用しています。</p>
+  </div>
+
+  <div class="pv-section">
+    <h2>7. 開示・訂正・削除のご請求</h2>
     <p>ユーザーご本人から個人情報の開示・訂正・削除をご希望の場合は、お問い合わせフォームよりご連絡ください。ご本人確認のうえ、合理的な範囲で速やかに対応します。</p>
   </div>
 
-  <!-- 7 -->
-  <div class="policy-section">
-    <h2>7. プライバシーポリシーの変更</h2>
+  <div class="pv-section">
+    <h2>8. プライバシーポリシーの変更</h2>
     <p>当団体は、必要に応じて本ポリシーを改定することがあります。変更後のポリシーは、当ページに掲載した時点から効力を生じます。</p>
   </div>
 
-  <!-- 8 -->
-  <div class="policy-section">
-    <h2>8. お問い合わせ</h2>
-    <p>個人情報の取り扱いに関するご意見・ご質問は、以下よりお問い合わせください。</p>
-    <div style="margin-top:14px;">
-      <a href="contact.html" class="btn btn-secondary">お問い合わせフォームへ</a>
+  <div class="pv-section">
+    <h2>9. お問い合わせ</h2>
+    <p>個人情報の取り扱いに関するご意見・ご質問は、お問い合わせページからご連絡ください。</p>
+    <div style="margin-top:16px;">
+      <a href="contact.html" class="pv-btn">お問い合わせページへ →</a>
     </div>
   </div>
-
 </div>
 
-<footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-grid">
+<!-- フッター -->
+<footer style="background:#3D2B1F;color:rgba(255,255,255,0.7);padding:48px 24px 24px;">
+  <div style="max-width:1000px;margin:0 auto;">
+    <div style="display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,0.1);margin-bottom:24px;">
       <div>
-        <div class="footer-logo">アイ愛クラブ</div>
-        <p class="footer-desc">保護猫たちに温かい家族を。三重県津市を拠点に活動する保護猫活動団体です。</p>
+        <div style="font-family:'Kiwi Maru',serif;font-size:18px;color:#fff;margin-bottom:6px;font-weight:500;">アイ<span style="color:#79c4c1;">愛</span>クラブ</div>
+        <p style="font-size:13px;line-height:1.8;">三重県津市を拠点に活動する保護猫活動団体です。<br>動物も人も幸せに暮らせるまちをめざしています。</p>
       </div>
-      <div class="footer-col"><h4>猫を探す</h4><ul><li><a href="cats.html">猫一覧</a></li><li><a href="flow.html">お迎えの流れ</a></li><li><a href="conditions.html">飼い主の条件</a></li></ul></div>
-      <div class="footer-col"><h4>情報</h4><ul><li><a href="about.html">団体について</a></li><li><a href="column.html">コラム</a></li><li><a href="contact.html">お問い合わせ</a></li></ul></div>
-      <div class="footer-col"><h4>その他</h4><ul><li><a href="privacy.html">プライバシーポリシー</a></li><li><a href="login.html">団体ログイン</a></li></ul></div>
+      <div>
+        <h4 style="font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:#79c4c1;margin-bottom:14px;">猫を探す</h4>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
+          <li><a href="cats.html" style="font-size:13px;color:rgba(255,255,255,0.65);text-decoration:none;">猫一覧</a></li>
+          <li><a href="flow.html" style="font-size:13px;color:rgba(255,255,255,0.65);text-decoration:none;">お迎えの流れ</a></li>
+          <li><a href="conditions.html" style="font-size:13px;color:rgba(255,255,255,0.65);text-decoration:none;">飼い主の条件</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:#79c4c1;margin-bottom:14px;">情報</h4>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
+          <li><a href="about.html" style="font-size:13px;color:rgba(255,255,255,0.65);text-decoration:none;">団体について</a></li>
+          <li><a href="column.html" style="font-size:13px;color:rgba(255,255,255,0.65);text-decoration:none;">コラム</a></li>
+          <li><a href="contact.html" style="font-size:13px;color:rgba(255,255,255,0.65);text-decoration:none;">お問い合わせ</a></li>
+          <li><a href="privacy.html" style="font-size:13px;color:rgba(255,255,255,0.65);text-decoration:none;">プライバシーポリシー</a></li>
+        </ul>
+      </div>
     </div>
-    <div class="footer-bottom">
-      <span class="footer-copy">© 2026 保護猫活動団体 アイ愛クラブ</span>
-      <a href="privacy.html" style="font-size:12px;color:var(--text-muted);">プライバシーポリシー</a>
+    <div style="display:flex;justify-content:space-between;align-items:center;font-size:11px;color:rgba(255,255,255,0.4);flex-wrap:wrap;gap:8px;">
+      <span>© 2026 保護猫活動団体 アイ愛クラブ</span>
+      <a href="privacy.html" style="color:rgba(255,255,255,0.4);text-decoration:none;">プライバシーポリシー</a>
     </div>
   </div>
 </footer>
 
 <script>
-  function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('open'); }
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
 </script>
-
 </body>
 </html>
